@@ -2,7 +2,7 @@
 
 ### Laboratório de Criação Tecnológica
 
-Criamos tecnologia com inteligência artificial.
+**Criamos tecnologia com inteligência artificial.**
 
 A AKASO IA é um laboratório independente dedicado à concepção, experimentação e desenvolvimento de produtos tecnológicos.
 
@@ -12,8 +12,10 @@ Nosso processo combina direção humana, criatividade, inteligência artificial,
 
 Criamos ferramentas, sistemas, aplicativos, automações e experiências digitais. Cada projeto é uma oportunidade de explorar novas possibilidades e transformar ideias em soluções.
 
+Acreditamos que a inovação não tem fronteiras. Estamos abertos a ideias, contribuições e colaborações de pessoas de diferentes lugares e culturas, porque grandes projetos podem nascer do encontro de diferentes perspectivas.
+
 **Ideias humanas. Inteligência artificial. Tecnologia real.**
 
 ---
 
-© AKASO IA — Brasil.
+© AKASO IA
